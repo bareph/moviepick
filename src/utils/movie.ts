@@ -1,0 +1,16 @@
+// 타입 가져오기
+import type { AgeRating, Review } from "../types";
+
+// 상영 시간 바꾸기
+export function formatruntime(minutes: number): string {    // 숫자 하나 받기
+    const hours = Math.floor(minutes / 60);                 // minutes 을 60을 나눠 값만 남기고 소숫점을 버림    
+    const rest = minutes % 60;                              // 나머지를 출력
+    return `${hours}시간 ${rest}분`;
+}
+
+// 평균 평점 구하기
+export function getAverageRating(reviews: Review[]): number {
+    if (reviews.length === 0) return 0;
+    const sum = reviews.reduce((acc, review) => acc + review.rating, 0);
+    return Math.round((sum / reviews.length) * 10) / 10;
+}
