@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "시간의 정원",
+    "poster": "https://placehold.co/400x600?text=Garden+of+Time",
+    "genre": "SF",
+    "ageRating": "12",
+    "showStatus": "상영 중",
+    "releaseDate": "2026-11-25",
+    "runtime": 128,
+    "director": "김하늘",
+    "synopsis": "멈춰 버린 시계탑 아래...",
+    "cast": [{ "id": 1, "name": "이서연", "role": "정원사 수아" }],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "영화덕후",
+        "rating": 5,
+        "content": "영상미가 아름다워요.",
+        "date": "2026-11-28"
+      }
+    ]
+  }
+]

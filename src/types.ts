@@ -38,3 +38,11 @@ export type Movie = {
   cast: CastMember[]; // 객체 타입의 배열 → Movie와 CastMember를 연결
   reviews: Review[]; // 객체 타입의 배열 → Movie와 Review를 연결
 };
+
+export type LoadStatus = "loading" | "success" | "error";
+export type ViewMode = "list" | "detail";
+export type ReviewInput = {
+  author: string;
+  rating: number;
+  content: string;
+};

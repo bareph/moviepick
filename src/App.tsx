@@ -13,10 +13,7 @@ export default function App() {
   const recommended = movies.slice(1);
 
   return (
-    <div
-      className="
-          min-h-screen bg-slate-100 text-slate-800"
-    >
+    <div className="min-h-screen bg-slate-100 text-slate-800">
       <Header />
       <main
         className="
