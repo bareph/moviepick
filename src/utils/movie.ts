@@ -22,3 +22,10 @@ export function getAgeLabel(rating: AgeRating): string {
   if (rating === "15") return "15세";
   return "청소년 관람불가";
 }
+
+export function getAgeBadgeClass(rating: AgeRating): string {
+  if (rating === "ALL") return "bg-green-500";
+  if (rating === "12") return "bg-sky-500";
+  if (rating === "15") return "bg-amber-500";
+  return "bg-red-600";
+}
