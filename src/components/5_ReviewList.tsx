@@ -12,30 +12,20 @@ export default function ReviewList({ reviews }: { reviews: Review[] }) {
       </p>
 
       <ul className="flex flex-col gap-3">
-        <li className="rounded-2xl border border-slate-200 p-4">
-          <span className="font-semibold">{reviews[0].author}</span>
-          <span className="ml-2 text-sm text-amber-500">
-            ⭐{reviews[0].rating}
-          </span>
-          <p className="mt-1 text-slate-600">{reviews[0].content}</p>
-          <p className="mt-1 text-slate-400 text-xs">{reviews[0].date}</p>
-        </li>
-        <li className="rounded-2xl border border-slate-200 p-4">
-          <span className="font-semibold">{reviews[1].author}</span>
-          <span className="ml-2 text-sm text-amber-500">
-            ⭐{reviews[1].rating}
-          </span>
-          <p className="mt-1 text-slate-600">{reviews[1].content}</p>
-          <p className="mt-1 text-slate-400 text-xs">{reviews[1].date}</p>
-        </li>
-        <li className="rounded-2xl border border-slate-200 p-4">
-          <span className="font-semibold">{reviews[2].author}</span>
-          <span className="ml-2 text-sm text-amber-500">
-            ⭐{reviews[2].rating}
-          </span>
-          <p className="mt-1 text-slate-600">{reviews[2].content}</p>
-          <p className="mt-1 text-slate-400 text-xs">{reviews[2].date}</p>
-        </li>
+        {/* review = 지금 돌고 있는 리뷰 1개 */}
+        {reviews.map((review) => (
+          <li
+            key={review.id}
+            className="rounded-xl border border-slate-200 p-4"
+          >
+            <span className="font-semibold">{review.author}</span>
+            <span className="ml-2 text-sm text-amber-500">
+              ⭐{review.rating}
+            </span>
+            <p className="mt-1 text-slate-600">{review.content}</p>
+            <p className="mt-1 text-xs text-slate-400">{review.date}</p>
+          </li>
+        ))}
       </ul>
     </section>
   );

@@ -1,5 +1,5 @@
 // 타입 가져오기
-import type { AgeRating, Review } from "../types";
+import type { AgeRating, Genre, Review } from "../types";
 
 // 상영 시간 바꾸기
 export function formatRuntime(minutes: number): string {
@@ -28,4 +28,9 @@ export function getAgeBadgeClass(rating: AgeRating): string {
   if (rating === "12") return "bg-sky-500";
   if (rating === "15") return "bg-amber-500";
   return "bg-red-600";
+}
+
+export function getGenreGradient(genre: Genre): string {
+  if (genre === "SF") return "from-indigo-500 to-slate-900";
+  return "from-emerald-600 to-slate-900";
 }

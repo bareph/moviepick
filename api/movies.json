@@ -9,16 +9,152 @@
     "releaseDate": "2026-11-25",
     "runtime": 128,
     "director": "김하늘",
-    "synopsis": "멈춰 버린 시계탑 아래...",
-    "cast": [{ "id": 1, "name": "이서연", "role": "정원사 수아" }],
+    "synopsis": "멈춰 버린 시계탑 아래, 매일 같은 하루를 반복하는 작은 마을. 정원사 수아는 시간이 흐르지 않는 이유가 마을 한가운데 정원에 숨겨져 있다는 사실을 알게 된다. 사라진 하루를 되찾기 위해 수아는 시간을 기억하는 소년 도윤과 함께 정원의 가장 깊은 곳으로 향한다.",
+    "cast": [
+      { "id": 1, "name": "이서연", "role": "정원사 수아" },
+      { "id": 2, "name": "박준호", "role": "소년 도윤" },
+      { "id": 3, "name": "최민정", "role": "시계공 할머니" },
+      { "id": 4, "name": "정우성", "role": "마을 이장" }
+    ],
     "reviews": [
       {
         "id": 1,
         "author": "영화덕후",
         "rating": 5,
-        "content": "영상미가 아름다워요.",
+        "content": "영상미가 정말 아름다워요. 마지막 장면에서 울었습니다.",
         "date": "2026-11-28"
+      },
+      {
+        "id": 2,
+        "author": "주말관객",
+        "rating": 4,
+        "content": "설정이 신선하고 배우들 연기가 좋았어요.",
+        "date": "2026-11-30"
+      },
+      {
+        "id": 3,
+        "author": "팝콘러버",
+        "rating": 3,
+        "content": "중반부가 조금 늘어지지만 결말은 만족스러워요.",
+        "date": "2026-12-02"
       }
     ]
+  },
+  {
+    "id": 2,
+    "title": "마지막 신호",
+    "poster": "https://placehold.co/400x600?text=Last+Signal",
+    "genre": "SF",
+    "ageRating": "15",
+    "showStatus": "상영 중",
+    "releaseDate": "2026-10-15",
+    "runtime": 115,
+    "director": "오지훈",
+    "synopsis": "우주 정거장에 도착한 정체불명의 신호. 통신 담당관 하린은 그 신호가 20년 전 실종된 탐사선에서 왔다는 사실을 알아낸다.",
+    "cast": [
+      { "id": 1, "name": "김태리", "role": "통신 담당관 하린" },
+      { "id": 2, "name": "류준열", "role": "정거장 사령관" }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "우주덕",
+        "rating": 4,
+        "content": "긴장감이 끝까지 유지돼요.",
+        "date": "2026-10-20"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "어느 봄날의 편지",
+    "poster": "https://placehold.co/400x600?text=Spring+Letter",
+    "genre": "로맨스",
+    "ageRating": "ALL",
+    "showStatus": "상영 예정",
+    "releaseDate": "2027-01-10",
+    "runtime": 102,
+    "director": "한소희",
+    "synopsis": "10년 전 부치지 못한 편지가 이삿짐 속에서 발견되고, 편지의 주인을 찾아 나선 두 사람이 다시 만나게 된다.",
+    "cast": [
+      { "id": 1, "name": "아이유", "role": "서점 주인 봄" },
+      { "id": 2, "name": "박보검", "role": "우체부 겨울" }
+    ],
+    "reviews": []
+  },
+  {
+    "id": 4,
+    "title": "검은 추적자",
+    "poster": "https://placehold.co/400x600?text=Black+Chaser",
+    "genre": "스릴러",
+    "ageRating": "19",
+    "showStatus": "상영 종료",
+    "releaseDate": "2026-06-03",
+    "runtime": 134,
+    "director": "강도윤",
+    "synopsis": "도시를 뒤흔든 연쇄 사건. 범인을 쫓는 형사와 기자에게 주어진 시간은 단 48시간이다.",
+    "cast": [
+      { "id": 1, "name": "황정민", "role": "강력반 형사" },
+      { "id": 2, "name": "전도연", "role": "사회부 기자" },
+      { "id": 3, "name": "조진웅", "role": "용의자" }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "스릴러광",
+        "rating": 5,
+        "content": "반전이 대박입니다.",
+        "date": "2026-06-10"
+      },
+      {
+        "id": 2,
+        "author": "심약한관객",
+        "rating": 2,
+        "content": "너무 무서웠어요.",
+        "date": "2026-06-12"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "아버지의 바다",
+    "poster": "https://placehold.co/400x600?text=Father's+Sea",
+    "genre": "드라마",
+    "ageRating": "12",
+    "showStatus": "상영 중",
+    "releaseDate": "2026-11-05",
+    "runtime": 121,
+    "director": "이준익",
+    "synopsis": "평생 바다만 바라본 늙은 어부와 도시로 떠났던 아들이 마지막 출항을 함께하며 서로를 이해해 가는 이야기.",
+    "cast": [
+      { "id": 1, "name": "송강호", "role": "어부 덕수" },
+      { "id": 2, "name": "이제훈", "role": "아들 민재" }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "감성충전",
+        "rating": 5,
+        "content": "부모님 생각이 많이 났어요.",
+        "date": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "레드 존",
+    "poster": "https://placehold.co/400x600?text=Red+Zone",
+    "genre": "액션",
+    "ageRating": "15",
+    "showStatus": "상영 예정",
+    "releaseDate": "2026-12-24",
+    "runtime": 110,
+    "director": "류승완",
+    "synopsis": "봉쇄된 도시 한가운데 고립된 특수요원이 민간인을 구출하기 위해 단 하나의 탈출로를 뚫어야 한다.",
+    "cast": [
+      { "id": 1, "name": "마동석", "role": "특수요원 강철" },
+      { "id": 2, "name": "김고은", "role": "구조대원 지수" }
+    ],
+    "reviews": []
   }
 ]
